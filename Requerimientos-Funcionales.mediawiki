@@ -25,5 +25,5 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 |El sistema deberá (descripción de la funcionalidad).
 |-
 !Prioridad del Requerimiento
-|(Alta ó Baja)
+|(Alta, Media ó Baja)
 |}
