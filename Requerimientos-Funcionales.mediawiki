@@ -13,7 +13,7 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Requerim
 A continuación se describen los Requerimientos Funcionales asociados al proyecto SA-KARATEDO, basado en cada módulo.
 
 
-==Modulo (Número de módulo)==
+==Módulo (Número de módulo)==
 ===(Nombre del módulo)===
 (Breve descripción del módulo)
 
