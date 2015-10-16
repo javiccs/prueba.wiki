@@ -3,7 +3,7 @@ __NOTOC__
 
 En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de Uso que es el siguiente :
 
-'''Requerimientos No Funcionales: '''
+'''Caso de Uso: '''
 
 (Siglas del Proyecto)_CU_(Número de Módulo)_(Número de Requerimiento Asociado)_(Número de Caso de Uso). 
 
