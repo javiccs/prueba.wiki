@@ -24,7 +24,7 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de
 |(Culminación del Caso de Uso de manera fallida, no cumple con su objetivo).
 |-
 !Actor Primario
-|*(Artor(es)).
+|*(Actor(es)).
 |-
 !Disparador 
 |(Causante de que el Caso de Uso se ejecute).
