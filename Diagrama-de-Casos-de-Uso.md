@@ -1,5 +1,5 @@
 A continuación se muestran los diagramas de Caso de Uso por módulo:
 
-##Modulo (Número de Módulo)
+##Módulo (Número de Módulo)
 ###(Caso de Uso)
 [ ![Diagrama de Caso de Uso Modulo (Número de Módulo)](http://i.imgur.com/(Imagen Exportada de imgur.com) =300x) ](http://imgur.com/(Imagen Exportada de imgur.com)) 
