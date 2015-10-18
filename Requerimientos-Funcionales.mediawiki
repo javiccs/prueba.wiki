@@ -1,29 +1,732 @@
 __NOTOC__
 =Especificación de Estándares=
 
-En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Requerimientos Funcionales, el cual se explica a continuación:
+En el sistema Totem se ha definido un estándar para el ID de los requerimientos y los Casos de uso que es el siguiente : 
 
-'''Requerimientos Funcionales: '''
+'''Requerimientos: '''
 
-(Siglas del Proyecto)_RF_(Número de Módulo)_(Número de Requerimiento)
+Siglas del Proyecto_RF_Número de Módulo_Número de Requerimiento
 
+'''Requerimientos no funcionales:'''
+
+Siglas del Proyecto_RNF_Número de Requerimiento
+
+'''Casos de Uso:'''
+
+Siglas del Proyecto_CU_Número de Módulo_Número de Requerimiento Asociado_Número Caso de Uso
+
+También se definió el estándar de los reportes y son los siguientes:
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtMmYybXZmRVNOdlU&authuser=0 Reporte Requerimientos Funcionales]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtTDIzVEZUSENGNmM&authuser=0 Reporte Requerimientos No Funcionales]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtOE9Kdm8wYWEyZlU&authuser=0 Reporte Documento ERS]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtMXU5dl9zZ002Z28&authuser=0 Reporte Casos de Uso]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtTVFCQ3ctUDRIdlE&authuser=0 Reporte Factura]
 
 =Requerimientos Funcionales=
 
-A continuación se describen los Requerimientos Funcionales asociados al proyecto SA-KARATEDO, basado en cada módulo.
+A continuación se describen los requerimientos Funcionales asociados al proyecto Totem, divididos por Módulos de funcionalidades.
 
-
-==Módulo (Número de módulo)==
-===(Nombre del módulo)===
-(Breve descripción del módulo)
+==Modulo 1==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
 {|
 !ID Requerimiento
-|SKD_RF_(Número de Módulo)_(Número de Requerimiento)
+|TOT_RF_1_1
 |-
 !Requerimiento
-|El sistema deberá (descripción de la funcionalidad).
+|El sistema deberá permitir el inicio de sesión, pidiendo a los usuarios el Username y la contraseña.
 |-
 !Prioridad del Requerimiento
-|(Alta, Media ó Baja)
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_1_2
+|-
+!Requerimiento
+| El sistema deberá permitirle al usuario cerrar su sesión.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_1_3
+|-
+!Requerimiento
+| El sistema deberá permitir la recuperación de la clave a través de un mensaje enviado a la cuenta del correo electrónico del usuario, donde se le proporcionara un Link que lo redireccionará a la pregunta de seguridad permitiendo así el cambio de clave. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+==Modulo 2==
+===Gestión de Empresas y Clientes===
+Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes.
+
+{|
+!ID Requerimiento
+|TOT_RF_2_1
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador agregar, los datos a manejar son:
+* RIF.
+* Razón Social.
+* País.
+* Estado.
+* Dirección.
+* Código Postal.
+* Teléfono.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_2
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador la modificación de los siguientes datos:
+* Razón Social.
+* País.
+* Estado.
+* Dirección.
+* Código Postal.
+* Teléfono.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_3
+|-
+!Requerimiento
+| El sistema deberá permitir la consulta de Empresas cliente activas e inactivas
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_4
+|-
+!Requerimiento
+| El sistema deberá permitir al administrador registrar. Los datos de los contactos de empresas a registrar son los siguientes:
+* Nombre.
+* Apellido.
+* C.I.
+* Cargo Empresarial.
+* Correo Electrónico.
+* Teléfono.
+
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_5
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador modificar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_6
+|-
+!Requerimiento
+|El sistema deberá permitir a los usuarios consultar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+==Modulo 3==
+===Gestión de Involucrados===
+Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software.
+
+{|
+!ID Requerimiento
+|TOT_RF_3_1
+|-
+!Requerimiento
+|El sistema deberá permitir la asignación al  proyecto él o los empleados involucrados del cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_2
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de él o los empleados involucrados del cliente en el proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_3
+|-
+!Requerimiento
+|El sistema permitirá la asignación del personal involucrado de la compañía de software al proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_4
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de él o los empleados involucrados de la compañía del software en el proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_5
+|-
+!Requerimiento
+|El sistema permitirá la consulta de los siguientes datos del involucrado: nombre, apellido,cargo y empresa de cada uno de los involucrados en el proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_6
+|-
+!Requerimiento
+|El sistema permitirá consultar el detalle de cada personal involucrado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+==Modulo 4==
+===Gestión de proyectos===
+Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
+
+{|
+!ID Requerimiento
+|TOT_RF_4_1
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador crear proyectos los cuales tedran los siguientes datos:
+código del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El código de proyecto podrá ser editado por el administrador del proyecto). Nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_2
+|-
+!Requerimiento
+|El sistema deberá permitir a los usuarios consultar los  proyectos existentes asociados a su cuenta según el status de los mismos (activo e inactivo), además de poder consultar quienes participan (empresas desarrolladoras, clientes y trabajadores pertenecientes a las mismas) y toda la información general del proyecto (requerimientos funcionales y no funcionales, casos de uso, minutas)
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_3
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador modificar los datos del proyecto los cuales son el código, nombre, descripción y costo de proyectos existentes.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_4
+|-
+!Requerimiento
+|El sistema permitirá al administrador eliminar proyectos existentes.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_5
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador activar o desactivar un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_6
+|-
+!Requerimiento
+|
+El sistema deberá permitir al administrador generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, el cual sera validado con la cantidad de requerimientos que se hayan realido; datos dela  empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_7
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario generar el documento de especificación de requerimientos del software (ERS) del proyecto como producto final entregable, el cual contendrá los requerimientos funcionales y no funcionales, involucrados con sus respectivas responsabilidades y casos de uso asociados a un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_8
+|-
+!Requerimiento
+|El sistema deberá mostrar una lista con los requerimientos funcionales y no funcionales, los casos de uso asociados a ese proyecto y las personas involucradas a ese proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+=Modulo 5=
+==Gestión de requerimientos y reportes==
+Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.
+
+{|
+!ID Requerimiento
+|TOT_RF_5_1
+|-
+!Requerimiento
+|El sistema deberá permitir agregar, modificar y eliminar requerimientos, solo cuando valide que el proyecto se encuentra activo.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_2
+|-
+!Requerimiento
+|El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son: '''ID del requerimiento:''' ''<nowiki> <Código del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia> (Este identificador del requerimiento se genera de manera automática tomando el código del proyecto al que se asocia, la opción del tipo de requerimiento que se selecciona y la secuencia de los requerimientos agregados)</nowiki>'', '''Tipo de requerimiento: '''  ''<nowiki><”Funcional” o “No Funcional”></nowiki>'', '''Descripción del requerimiento''', siguiendo el formato: ''<nowiki>“El sistema deberá…” + <función del requerimiento></nowiki>'', '''Prioridad:''' ''<nowiki><Alta, media o baja></nowiki>'', '''Status:''' ''<nowiki><”Finalizado” o “No Finalizado”></nowiki>'' (Por defecto se registra como “No Finalizado” cada requerimiento).
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_3
+|-
+!Requerimiento
+| El sistema deberá permitir la modificación de los campos de descripción y prioridad de los requerimientos funcionales y no funcionales previamente asociados a un proyecto dado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_4
+|-
+!Requerimiento
+| El sistema deberá permitir eliminar los requerimientos funcionales y no funcionales de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_5
+|-
+!Requerimiento
+| El sistema deberá permitir la búsqueda de requerimientos funcionales y no funcionales, que se encuentran asociados a un proyecto en específico.
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_6
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por ID.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_7
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por su prioridad.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_8
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por ID.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_9
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por su prioridad.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RF_5_10
+|-
+!Requerimiento
+| El sistema deberá permitir la actualización del status de “No Finalizado” a “Finalizado” de un requerimiento funcional o no funcional, asociado a un proyecto en específico. 
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
+
+==Módulo 6==
+===Gestión de Casos de Uso y Reportes===
+Este módulo se encarga de la gestión de todo lo relacionado con los casos de uso.
+
+{|
+!ID Requerimiento
+|TOT_RF_6_1
+|-
+!Requerimiento
+|El sistema deberá permitir la creación de los los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a manejar serán:
+* Nombre de caso de uso.
+* Precondición.
+* Condición final de éxito.
+* Condición final de fallo.
+* Actor Primario.
+* Disparador.
+* Escenario principal de éxito.
+* Extensiones.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_2
+|-
+!Requerimiento
+|El sistema deberá permitir la actualización de los campos de los casos de uso así como los requerimientos asociados a este siempre que el caso de uso esté relacionado en al menos a un requerimiento. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_3
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de los casos de uso de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_4
+|-
+!Requerimiento
+|El sistema deberá mostrar la información de los casos de uso en una plantilla única.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_5
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o administrador consultar los casos de uso clasificados por actor.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_6
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o administrador consultar los casos de uso ordenados por ID.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_7
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o administrador Listar los actores del proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_8
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o administrador Crear los actores del proyecto. Los datos a manejar serán:
+* Nombre.
+* Descripción.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RF_6_9
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o administrador actualizar la informacion de los actores del proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_10
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de los actores de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+==Modulo 7==
+===Gestión de Roles y Usuarios===
+Este módulo se encarga de la gestión de los usuarios y el manejo de los roles del sistema.
+
+{|
+!ID Requerimiento
+|TOT_RF_7_1
+|-
+!Requerimiento
+|El sistema deberá permitir el registro de nuevos usuarios, almacenando la siguiente información por usuario : username, clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_2
+|-
+!Requerimiento
+|El sistema deberá permitir modificar la información de los usuarios. Solo se podrá modificar la siguiente información: clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_3
+|-
+!Requerimiento
+|El sistema deberá almacenar la clave del usuario encriptada utilizando el algoritmo SHA-256.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_4
+|-
+!Requerimiento
+|El sistema deberá validar que las cuentas de usuarios sean únicas por medio del username.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_5
+|-
+!Requerimiento
+|El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: "Correo"@"Dominio del correo"
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_6
+|-
+!Requerimiento
+|El sistema deberá validar que cada correo electrónico este asociado únicamente a una cuenta en particular
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_8
+|-
+!Requerimiento
+|El sistema deberá contar con los siguientes cargos dentro de la empresa:  
+Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base de datos y documentador 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_9
+|-
+!Requerimiento
+|El sistema deberá permitir el ingreso de nuevos cargos dentro de la empresa 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+==Modulo 8==
+===Gestión de Minutas y reportes===
+El presente módulo se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
+
+{|
+!ID Requerimiento
+|TOT_RF_8_1
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la
+siguiente información:
+*Proyecto al cual la minuta esta asociada.
+*Fecha y hora de la minuta.
+*Motivo de la reunión.
+*Participante (Se almacenara si asistieron o no, correo electrónico y compañía).
+*Puntos tratados y el nivel de desarrollo de los mismos.
+*Observaciones.
+*Acuerdos y sus responsables.
+*Compromisos y fecha de cumplimiento de los mismos.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_2
+|-
+!Requerimiento
+|El sistema deberá permitir editar minutas (todos los campos) de proyectos que se encuentren activos.
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_3
+|-
+!Requerimiento
+|El sistema tendrá la opción de consultar todas las minutas, además de poder filtar por fecha, proyecto y tema.
+
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_4
+|-
+!Requerimiento
+|El sistema deberá mostrar en detalle toda la información relacionada a una minuta en particular una vez la
+misma sea creada o modificada.
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_5
+|-
+!Requerimiento
+|El sistema deberá tener la opción de imprimir la minuta en un documento PDF.
+
+|-
+!Prioridad del Requerimiento
+|Alta
 |}
